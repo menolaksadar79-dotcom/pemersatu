@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>18+ Video Player</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1 class="page-title">🔞 Konten 18+</h1>
+
+  <h2 id="videoTitle" class="video-title"></h2>
+
+  <div class="player">
+
+    <!-- THUMBNAIL -->
+    <div id="thumb" class="thumb">
+      <img src="" alt="thumbnail">
+      <div class="play">▶</div>
+    </div>
+
+    <!-- VIDEO -->
+    <div id="videoBox" class="video hidden">
+      <iframe id="iframe" allowfullscreen></iframe>
+      <div id="overlay" class="overlay"></div>
+    </div>
+
+  </div>
+
+  <!-- NAVIGATION -->
+  <div class="nav">
+    <button id="prev">⏮ Previous</button>
+    <button id="next">Next ⏭</button>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
